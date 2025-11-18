@@ -1,0 +1,140 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "gilrow";
+}
+html body {
+    width: 100%;
+    height: 100%;
+}
+#main {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+
+}
+#back {
+    width: 100%;
+    height: 100vh;
+    background-color: red;
+}
+#back img {
+    width: 100%;
+    height: 100%;
+}
+#top {
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    ;
+}
+#workingarea {
+    position: relative;
+    margin: 0 auto;
+    width: 80%;
+    height: 100vh;
+    max-width: 1920px;
+}
+#nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0px;
+
+}
+
+#nav img {
+    height: 50px; 
+}
+
+#nleft {
+    display: flex;
+    align-items: center;
+}
+
+#nav a {
+    pointer-events: all;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-family: "gilrow";
+}
+
+#nleft,
+#nright {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#vikas {
+    position: absolute;
+    top: 30%;
+    left: 0;
+
+    transform: translate(0% -50%);
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+#heroleft {
+    min-width: 50%;
+}
+
+#heroleft .elem {
+    height: 11vh;
+    overflow: hidden;
+}
+
+#heroleft .elem h1 {
+    line-height: .9;
+    font-family: "kajiro";
+    color: #fff;
+    font-weight: 100;
+    font-size: 7vw;
+}
+
+#heroleft button {
+    pointer-events: all;
+    padding: .9vw 3vw;
+    font-size: 3.5vw;
+    margin-top: 2vw;
+    font-family: "kajiro";
+}
+
+#heroright {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 20%;
+    color: #fff;
+}
+
+#heroright {
+    font-size: 14px;
+    font-weight: 300;
+    text-align: right;
+}
+
+#heroright #imagediv {
+    width: 100%;
+    height: 170px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-image: url(https://media.istockphoto.com/id/1183183791/photo/talented-female-artist-works-on-abstract-oil-painting-using-paint-brush-she-creates-modern.jpg?s=612x612&w=0&k=20&c=QrR6QQxioyM6zT5qPpKxr9KFz2VRrhVO3rXJ8fIfswY=);
+    background-size: cover;
+    background-position: center;
+}
+
+#heroright p:nth-child(2) {
+    margin-bottom: 100px;
+}
